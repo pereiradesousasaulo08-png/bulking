@@ -387,6 +387,11 @@ document.addEventListener('visibilitychange',function(){
   if(!document.hidden&&today()!==lastToday){if(date===lastToday)date=today();lastToday=today();render()}
 });
 render();
+  if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./sw.js').catch(function () {});
+  });
+}
 </script>
 </body>
 </html>
