@@ -1,0 +1,25 @@
+{
+  "name": "Bulking",
+  "short_name": "Bulking",
+  "description": "Acompanhamento alimentar e metas para bulking",
+  "start_url": "/bulking/",
+  "scope": "/bulking/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%234ade80'/%3E%3Ctext x='96' y='134' font-size='108' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='%230f1115'%3EB%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%234ade80'/%3E%3Ctext x='256' y='358' font-size='288' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='%230f1115'%3EB%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
